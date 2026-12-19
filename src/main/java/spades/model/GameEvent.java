@@ -1,0 +1,6 @@
+package spades.model;
+
+public enum GameEvent {
+    HAND_DEALT, BID_PLACED, CARD_PLAYED, TRICK_WON,
+    SPADES_BROKEN, HAND_SCORED, BAG_PENALTY, GAME_OVER
+}
